@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VisualHub — Temukan kreator visual terpercaya di sekitar Anda</title>
+  <meta name="description" content="VisualHub mempertemukan klien dengan fotografer dan videografer terverifikasi di Jabodetabek. Harga paket transparan, pembayaran escrow, dan workspace proyek dalam satu aplikasi.">
+  <meta name="theme-color" content="#224178">
+  <link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/landing.css">
+</head>
+<body>
+  <a class="sr-only" href="#main">Lewati ke konten</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="VisualHub, beranda">
+        <img src="assets/img/logo-mark.svg" alt="" width="34" height="28">
+        <span class="brand-name">Visual<b>Hub</b></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Utama">
+        <a href="#cara-kerja" data-en="How it works">Cara kerja</a>
+        <a href="#paket" data-en="Packages">Paket</a>
+        <a href="#kreator" data-en="For creators">Untuk kreator</a>
+        <a href="#organisasi" data-en="For organizations">Untuk organisasi</a>
+        <a href="insights.html" data-en="Research">Riset</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Bahasa / Language">
+          <button type="button" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-primary" href="app.html" data-en="Try the prototype">Coba prototipe</a>
+        <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">
+            <span data-en="Find.">Temukan.</span>
+            <span data-en="Book.">Pesan.</span>
+            <span data-en="Manage.">Kelola.</span>
+          </h1>
+          <p class="hero-lede" data-en="Verified photographers and videographers near you. Package prices are clear from the start, and your payment is held safely until you approve the result.">Fotografer dan videografer terverifikasi di sekitar Anda. Harga paket jelas sejak awal, dan pembayaran ditahan aman sampai Anda menyetujui hasilnya.</p>
+
+          <form class="hero-search" action="app.html" id="heroSearch">
+            <label class="field">
+              <span data-en="Service">Layanan</span>
+              <select name="cat">
+                <option value="graduation" data-en="Graduation">Wisuda</option>
+                <option value="campus" data-en="Campus event">Acara kampus</option>
+                <option value="product" data-en="Product shoot">Foto produk</option>
+                <option value="concert" data-en="Concert">Konser</option>
+                <option value="wedding" data-en="Wedding">Pernikahan</option>
+                <option value="corporate" data-en="Corporate">Korporat</option>
+              </select>
+            </label>
+            <label class="field">
+              <span data-en="Location">Lokasi</span>
+              <select name="loc">
+                <option>Depok</option>
+                <option>Jakarta Selatan</option>
+                <option>Jakarta Pusat</option>
+                <option>Jakarta Barat</option>
+                <option>Jakarta Timur</option>
+                <option>Jakarta Utara</option>
+              </select>
+            </label>
+            <label class="field">
+              <span data-en="Date">Tanggal</span>
+              <input type="date" name="date">
+            </label>
+            <button class="btn btn-primary" type="submit" data-en="Find creators">Cari kreator</button>
+          </form>
+
+          <ul class="hero-trust">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z" fill="#194DA0"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-en="Escrow payment">Pembayaran escrow</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#D29B4B"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-en="ID- and portfolio-checked creators">Kreator dicek KTP &amp; portofolionya</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z" fill="#224178"/></svg><span data-en="Reviews only from real bookings">Ulasan hanya dari pesanan nyata</span></li>
+          </ul>
+        </div>
+
+        <figure class="viewfinder">
+          <div class="vf-frame">
+            <span class="vf-corner tl"></span><span class="vf-corner tr"></span><span class="vf-corner bl"></span><span class="vf-corner br"></span>
+            <div id="heroBA"></div>
+          </div>
+          <figcaption class="vf-caption">
+            <span class="vf-avatar" aria-hidden="true">RP</span>
+            <span class="vf-who">
+              <strong>Raka P. <svg class="verified-icon" viewBox="0 0 24 24" aria-label="VH Verified"><circle cx="12" cy="12" r="10" fill="#194DA0"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></strong>
+              <span data-en="Graduation edit, before and after colour grading">Edit foto wisuda, sebelum dan sesudah color grading</span>
+            </span>
+          </figcaption>
+          <p class="vf-hint" data-en="Drag the handle to judge the editing yourself, before you book.">Geser untuk menilai kualitas edit sendiri, sebelum memesan.</p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONVENTIONAL VS VISUALHUB -->
+    <section class="section compare" id="kenapa">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 data-en="Hiring a photographer shouldn't take dozens of DMs">Mencari fotografer tidak harus lewat puluhan DM</h2>
+          <p data-en="VisualHub keeps what already works in hiring a creator, and redesigns the four parts that slow people down.">VisualHub mempertahankan cara orang sudah menyewa kreator, lalu merancang ulang empat bagian yang paling memperlambat.</p>
+        </div>
+        <div class="compare-table" role="table" aria-label="Cara biasa dibandingkan VisualHub">
+          <div class="compare-row compare-headrow" role="row">
+            <span role="columnheader" data-en="The usual way">Cara biasa</span>
+            <span role="columnheader">VisualHub</span>
+          </div>
+          <div class="compare-row" role="row">
+            <div role="cell"><h3 data-en="Slow booking">Pemesanan lambat</h3><p data-en="Search and contact photographers one by one.">Cari dan hubungi fotografer satu per satu.</p></div>
+            <div role="cell"><h3 data-en="Fast booking">Pemesanan cepat</h3><p data-en="Search by service, location and open dates. From search to booking in three taps.">Cari berdasarkan layanan, lokasi, dan tanggal kosong. Dari pencarian ke pemesanan dalam tiga ketukan.</p></div>
+          </div>
+          <div class="compare-row" role="row">
+            <div role="cell"><h3 data-en="Unclear pricing">Harga tidak jelas</h3><p data-en="The price depends on how well you negotiate.">Harga tergantung seberapa pandai menawar.</p></div>
+            <div role="cell"><h3 data-en="Transparent pricing">Harga transparan</h3><p data-en="Basic, Standard and Premium packages at fixed prices, shown upfront.">Paket Basic, Standard, dan Premium dengan harga tetap, terlihat sejak awal.</p></div>
+          </div>
+          <div class="compare-row" role="row">
+            <div role="cell"><h3 data-en="Hard to compare">Sulit membandingkan</h3><p data-en="Jumping between several social media accounts.">Bolak-balik membuka banyak akun media sosial.</p></div>
+            <div role="cell"><h3 data-en="Easy comparison">Mudah membandingkan</h3><p data-en="Portfolio, rating, skills and price on one page.">Portofolio, rating, keahlian, dan harga di satu halaman.</p></div>
+          </div>
+          <div class="compare-row" role="row">
+            <div role="cell"><h3 data-en="Fixed location">Lokasi terbatas</h3><p data-en="Limited to the studios you already know.">Terbatas pada studio yang sudah Anda kenal.</p></div>
+            <div role="cell"><h3 data-en="Hyper-local service">Layanan hyper-local</h3><p data-en="Creators near you come to wherever the event is.">Kreator di dekat Anda datang ke lokasi acara.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section how" id="cara-kerja">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 data-en="How it works">Cara kerjanya</h2>
+          <p data-en="One app from the first search to the final invoice.">Satu aplikasi dari pencarian pertama sampai invoice terakhir.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3 data-en="Find">Temukan</h3>
+            <p data-en="Filter by location, specialty, price, rating and date. Before–after portfolios show how each creator edits.">Saring berdasarkan lokasi, spesialisasi, harga, rating, dan tanggal. Portofolio before–after menunjukkan cara tiap kreator mengedit.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3 data-en="Book">Pesan</h3>
+            <p data-en="Pick a package, add extras if you need them, and pay. The money goes into escrow, not straight to the creator.">Pilih paket, tambahkan add-on bila perlu, lalu bayar. Dana masuk ke escrow, bukan langsung ke kreator.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3 data-en="Manage">Kelola</h3>
+            <p data-en="Chat, request revisions and download the invoice, work order (SPK) or tax invoice from one project workspace.">Chat, minta revisi, dan unduh invoice, SPK, atau faktur pajak dari satu workspace proyek.</p>
+          </li>
+        </ol>
+        <a class="btn btn-ghost how-cta" href="app.html" data-en="Walk through the flow in the prototype">Coba alurnya di prototipe</a>
+      </div>
+    </section>
+
+    <!-- ESCROW -->
+    <section class="section escrow" id="escrow">
+      <div class="wrap">
+        <div class="escrow-grid">
+          <div class="section-head">
+            <h2 data-en="Your money stays safe until you approve the result">Uang Anda aman sampai hasilnya Anda setujui</h2>
+            <p data-en="In our survey, 45.7% of people named fear of scams or lost deposits as their biggest problem. And 32.6% of creators said clients pay late. Escrow solves both.">Dalam survei kami, 45,7% responden menyebut takut tertipu atau kehilangan DP sebagai masalah terbesar. Sementara 32,6% kreator mengaku sering dibayar terlambat. Escrow menjawab keduanya.</p>
+          </div>
+          <ol class="escrow-flow">
+            <li><strong data-en="You pay for the package">Anda membayar paket</strong><span data-en="Bank transfer, e-wallet or card.">Transfer bank, e-wallet, atau kartu.</span></li>
+            <li><strong data-en="The money is held in escrow">Dana ditahan di escrow</strong><span data-en="With a licensed payment partner, not with the creator.">Di mitra pembayaran berlisensi, bukan di kreator.</span></li>
+            <li><strong data-en="The creator shoots and delivers">Kreator memotret dan mengirim hasil</strong><span data-en="Files and revisions go through the project workspace.">File dan revisi lewat workspace proyek.</span></li>
+            <li><strong data-en="You approve">Anda menyetujui</strong><span data-en="Or it is approved automatically 3 days after delivery.">Atau otomatis disetujui 3 hari setelah hasil dikirim.</span></li>
+            <li><strong data-en="The creator gets paid">Dana diteruskan ke kreator</strong><span data-en="On time, with no invoices to chase.">Tepat waktu, tanpa perlu menagih.</span></li>
+          </ol>
+        </div>
+        <div class="refund">
+          <h3 data-en="If plans change">Jika rencana berubah</h3>
+          <dl>
+            <div><dt data-en="7+ days before">7+ hari sebelum acara</dt><dd data-en="Full refund">Refund penuh</dd></div>
+            <div><dt data-en="3–6 days before">3–6 hari sebelum</dt><dd data-en="75% refund">Refund 75%</dd></div>
+            <div><dt data-en="Under 72 hours">Kurang dari 72 jam</dt><dd data-en="50% refund, the rest goes to the creator">Refund 50%, sisanya untuk kreator</dd></div>
+            <div><dt data-en="Reschedule">Ganti jadwal</dt><dd data-en="Once for free, 72+ hours ahead">Sekali gratis, 72+ jam sebelumnya</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section class="section packages" id="paket">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 data-en="Three packages, one final price">Tiga paket, satu harga final</h2>
+          <p data-en="Every creator sells the same three packages. The price you see is the price you pay: no haggling in chat and no booking fee for clients.">Setiap kreator menjual tiga paket yang sama. Harga yang terlihat adalah harga yang dibayar: tanpa nego di chat dan tanpa biaya pemesanan untuk klien.</p>
+        </div>
+        <div class="tiers">
+          <article class="tier">
+            <h3>Basic</h3>
+            <p class="tier-sub" data-en="Standard coverage">Liputan standar</p>
+            <p class="tier-price">Rp 800.000</p>
+            <ul>
+              <li data-en="4 hours of coverage">4 jam liputan</li>
+              <li data-en="1 highlight video">1 video highlight</li>
+              <li data-en="1 revision">1 kali revisi</li>
+            </ul>
+            <p class="tier-fit"><span data-en="Best for">Cocok untuk</span>: <span data-en="graduations, portraits, small events">wisuda, potret, acara kecil</span></p>
+            <a class="btn btn-ghost" href="app.html#/search" data-en="Find Basic creators">Cari kreator Basic</a>
+          </article>
+          <article class="tier tier-featured">
+            <span class="tier-flag" data-en="Most popular">Paling populer</span>
+            <h3>Standard</h3>
+            <p class="tier-sub" data-en="Coverage + social content">Liputan + konten sosmed</p>
+            <p class="tier-price">Rp 1.500.000</p>
+            <ul>
+              <li data-en="8 hours of coverage">8 jam liputan</li>
+              <li data-en="1 after-movie + 3 Reels/TikTok">1 after-movie + 3 Reels/TikTok</li>
+              <li data-en="2 revisions">2 kali revisi</li>
+            </ul>
+            <p class="tier-fit"><span data-en="Best for">Cocok untuk</span>: <span data-en="campus events, product launches">acara kampus, peluncuran produk</span></p>
+            <a class="btn btn-primary" href="app.html#/search" data-en="Find Standard creators">Cari kreator Standard</a>
+          </article>
+          <article class="tier">
+            <h3>Premium</h3>
+            <p class="tier-sub" data-en="Full visual campaign">Kampanye visual penuh</p>
+            <p class="tier-price">Rp 3.500.000</p>
+            <ul>
+              <li data-en="2 days (full event)">2 hari (acara penuh)</li>
+              <li data-en="1 after-movie + 5 Reels">1 after-movie + 5 Reels</li>
+              <li data-en="Unlimited revisions">Revisi tanpa batas</li>
+            </ul>
+            <p class="tier-fit"><span data-en="Best for">Cocok untuk</span>: <span data-en="weddings, corporate and brand campaigns">pernikahan, korporat, kampanye brand</span></p>
+            <a class="btn btn-ghost" href="app.html#/search" data-en="Find Premium creators">Cari kreator Premium</a>
+          </article>
+        </div>
+
+        <div class="included">
+          <p class="included-title" data-en="Every package includes">Setiap paket sudah termasuk</p>
+          <ul>
+            <li data-en="Escrow payment protection">Perlindungan pembayaran escrow</li>
+            <li data-en="A verified creator">Kreator terverifikasi</li>
+            <li data-en="Project workspace and invoice">Workspace proyek &amp; invoice</li>
+            <li data-en="24/7 support">Dukungan 24/7</li>
+          </ul>
+        </div>
+
+        <details class="addons">
+          <summary data-en="Optional add-ons, priced per item">Add-on opsional, harga per item</summary>
+          <table>
+            <tbody>
+              <tr><td data-en="Extra hour of coverage">Tambahan 1 jam liputan</td><td>Rp 150.000</td></tr>
+              <tr><td data-en="Express delivery in 48 hours">Pengiriman kilat 48 jam</td><td>Rp 200.000</td></tr>
+              <tr><td data-en="Extra revision round">Tambahan 1 kali revisi</td><td>Rp 100.000</td></tr>
+              <tr><td data-en="RAW files">File RAW</td><td>Rp 150.000</td></tr>
+              <tr><td data-en="Second shooter">Fotografer kedua</td><td>Rp 500.000</td></tr>
+              <tr><td data-en="Drone footage">Footage drone</td><td>Rp 400.000</td></tr>
+            </tbody>
+          </table>
+          <p class="addons-note" data-en="Outside the creator's home zone, a travel fee of Rp 50–150k is shown before checkout. Bookings less than 48 hours ahead carry a Rp 150k rush fee.">Di luar zona kreator, biaya transport Rp 50–150 ribu ditampilkan sebelum checkout. Pemesanan kurang dari 48 jam sebelum acara dikenakan biaya kilat Rp 150 ribu.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- SPECIALTIES -->
+    <section class="section specialties">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 data-en="Creators for every occasion">Kreator untuk setiap momen</h2>
+        </div>
+        <div class="spec-grid" id="specGrid"></div>
+      </div>
+    </section>
+
+    <!-- ORGANIZATIONS -->
+    <section class="section orgs" id="organisasi">
+      <div class="wrap orgs-grid">
+        <div>
+          <div class="section-head">
+            <h2 data-en="For campus organizations and small businesses">Untuk organisasi kampus dan UMKM</h2>
+            <p data-en="Budgets need paperwork. An organization account (with NPWP) produces it for every booking.">Anggaran butuh dokumen. Akun organisasi (dengan NPWP) menyiapkannya di setiap pesanan.</p>
+          </div>
+          <ul class="doc-list">
+            <li><strong data-en="Work order (SPK)">Surat Perintah Kerja (SPK)</strong><span data-en="Generated when the booking is paid.">Dibuat otomatis saat pesanan dibayar.</span></li>
+            <li><strong data-en="Tax invoice">Faktur pajak</strong><span data-en="Ready to download from the workspace.">Siap diunduh dari workspace.</span></li>
+            <li><strong data-en="Invoice terms">Invoice dengan termin</strong><span data-en="For organizations that pay through finance.">Untuk organisasi yang membayar lewat bagian keuangan.</span></li>
+          </ul>
+        </div>
+        <aside class="event-pass">
+          <p class="ep-name">Event Pass</p>
+          <p class="ep-price">Rp 4.050.000</p>
+          <p class="ep-detail" data-en="3 Standard bookings to use within one semester, paid up front. Saves 10% compared with booking one at a time.">3 pesanan Standard untuk dipakai dalam satu semester, dibayar di muka. Hemat 10% dibanding memesan satu per satu.</p>
+          <p class="ep-strike">Rp 4.500.000</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CREATORS -->
+    <section class="section creators" id="kreator">
+      <div class="wrap creators-grid">
+        <div>
+          <div class="section-head">
+            <h2 data-en="For creators: you shoot, we bring the clients and the payment">Untuk kreator: Anda berkarya, klien dan pembayarannya kami urus</h2>
+            <p data-en="Freelance photographers and videographers told us their biggest problems: finding steady clients (37%), messy schedules and invoices (34.8%) and late payment (32.6%).">Fotografer dan videografer freelance memberi tahu kami masalah terbesar mereka: klien yang tidak tetap (37%), jadwal dan invoice yang berantakan (34,8%), dan pembayaran terlambat (32,6%).</p>
+          </div>
+          <ul class="creator-points">
+            <li><strong data-en="Clients from your own area">Klien dari area Anda sendiri</strong><span data-en="Hyper-local search sends nearby clients to your profile.">Pencarian hyper-local mengarahkan klien terdekat ke profil Anda.</span></li>
+            <li><strong data-en="Guaranteed payout">Pembayaran terjamin</strong><span data-en="The client pays into escrow before the shoot.">Klien membayar ke escrow sebelum pemotretan.</span></li>
+            <li><strong data-en="One dashboard">Satu dashboard</strong><span data-en="Schedule, chat, revisions, invoices and payouts.">Jadwal, chat, revisi, invoice, dan pencairan dana.</span></li>
+            <li><strong data-en="Cancellation protection">Perlindungan pembatalan</strong><span data-en="Last-minute cancellations still pay you 50%.">Pembatalan mendadak tetap membayar Anda 50%.</span></li>
+          </ul>
+        </div>
+        <aside class="founding">
+          <p class="founding-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z" fill="currentColor"/></svg>Founding Creator</p>
+          <h3 data-en="The first 200 creators get">200 kreator pertama mendapat</h3>
+          <ul>
+            <li data-en="Free verification">Verifikasi gratis</li>
+            <li data-en="3 months of featured placement">3 bulan tampil di posisi unggulan</li>
+            <li data-en="A Founding Creator badge on your profile">Lencana Founding Creator di profil</li>
+          </ul>
+          <p class="founding-fee" data-en="10% commission, only when you get a job. No subscription, no pay-per-lead.">Komisi 10%, hanya saat Anda mendapat pekerjaan. Tanpa langganan, tanpa bayar per prospek.</p>
+          <a class="btn btn-gold" href="#daftar" data-role="creator" data-en="Register as a creator">Daftar sebagai kreator</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- LAUNCH + WAITLIST -->
+    <section class="section launch" id="daftar">
+      <div class="wrap launch-grid">
+        <div>
+          <div class="section-head">
+            <h2 data-en="Launching first in Jakarta and Depok, July 2027">Hadir pertama di Jakarta dan Depok, Juli 2027</h2>
+            <p data-en="Just in time for the August graduation season. Then the rest of Jabodetabek.">Tepat sebelum musim wisuda Agustus. Setelah itu, seluruh Jabodetabek.</p>
+          </div>
+          <ol class="roadmap">
+            <li><time>Jan–Apr 2027</time><span data-en="App built; 200 founding creators verified">Aplikasi dibangun; 200 founding creator diverifikasi</span></li>
+            <li><time data-en="May–Jun 2027">Mei–Jun 2027</time><span data-en="8-week soft launch in Depok and South Jakarta">Soft launch 8 minggu di Depok dan Jakarta Selatan</span></li>
+            <li class="now"><time data-en="Jul 2027">Jul 2027</time><span data-en="Phase 1: DKI Jakarta + Depok">Fase 1: DKI Jakarta + Depok</span></li>
+            <li><time>2028</time><span data-en="Phase 2: + Tangerang and Bekasi">Fase 2: + Tangerang dan Bekasi</span></li>
+            <li><time>2029</time><span data-en="Phase 3: + Bogor, all of Jabodetabek">Fase 3: + Bogor, seluruh Jabodetabek</span></li>
+          </ol>
+        </div>
+        <form class="waitlist" id="waitlist" novalidate>
+          <h3 data-en="Join the waitlist">Masuk daftar tunggu</h3>
+          <p class="waitlist-sub" data-en="New clients get a Rp 100k voucher for their first booking.">Klien baru mendapat voucher Rp 100 ribu untuk pesanan pertama.</p>
+          <label class="field"><span data-en="Name">Nama</span><input name="name" autocomplete="name" required></label>
+          <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+          <fieldset class="role-pick">
+            <legend data-en="I am a">Saya adalah</legend>
+            <label><input type="radio" name="role" value="client" checked><span data-en="Client">Klien</span></label>
+            <label><input type="radio" name="role" value="org"><span data-en="Organization">Organisasi</span></label>
+            <label><input type="radio" name="role" value="creator"><span data-en="Creator">Kreator</span></label>
+          </fieldset>
+          <label class="field"><span data-en="Area">Area</span>
+            <select name="area">
+              <option>Depok</option><option>Jakarta Selatan</option><option>Jakarta Pusat</option><option>Jakarta Barat</option><option>Jakarta Timur</option><option>Jakarta Utara</option><option>Tangerang</option><option>Bekasi</option><option>Bogor</option>
+            </select>
+          </label>
+          <p class="form-error" id="waitlistError" role="alert" hidden></p>
+          <button class="btn btn-primary" type="submit" data-en="Join the waitlist">Masuk daftar tunggu</button>
+          <p class="form-note" data-en="Concept prototype: this form is not connected to a server yet. Your details stay in this browser.">Prototipe konsep: formulir ini belum terhubung ke server. Data Anda hanya tersimpan di browser ini.</p>
+          <div class="waitlist-done" id="waitlistDone" hidden></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq">
+      <div class="wrap faq-wrap">
+        <div class="section-head"><h2 data-en="Questions">Pertanyaan</h2></div>
+        <div class="faq-list">
+          <details>
+            <summary data-en="Do clients pay any extra fees?">Apakah klien dikenai biaya tambahan?</summary>
+            <p data-en="No booking fee. The 10% commission is paid by the creator out of the package price. The only extras are add-ons you choose, a travel fee outside the creator's zone, or a rush fee for bookings under 48 hours. All of them are shown before you pay.">Tidak ada biaya pemesanan. Komisi 10% dibayar kreator dari harga paket. Biaya lain hanya add-on yang Anda pilih, biaya transport di luar zona kreator, atau biaya kilat untuk pesanan kurang dari 48 jam. Semuanya ditampilkan sebelum Anda membayar.</p>
+          </details>
+          <details>
+            <summary data-en="How are creators verified?">Bagaimana kreator diverifikasi?</summary>
+            <p data-en="We check each creator's ID and review their portfolio before they can take bookings. Verified creators carry the VH Verified badge on their profile.">Kami memeriksa KTP dan meninjau portofolio setiap kreator sebelum mereka bisa menerima pesanan. Kreator yang lolos mendapat lencana VH Verified di profilnya.</p>
+          </details>
+          <details>
+            <summary data-en="Can I negotiate the price with a creator?">Bisakah saya menawar harga dengan kreator?</summary>
+            <p data-en="No. List prices are final so every client pays the same. Discounts only come from published offers, such as the weekday saver (10% off Monday to Thursday) or the Event Pass.">Tidak. Harga yang tercantum adalah harga final agar setiap klien membayar sama. Potongan hanya berasal dari penawaran resmi, seperti hemat hari kerja (diskon 10% Senin–Kamis) atau Event Pass.</p>
+          </details>
+          <details>
+            <summary data-en="What if I'm not happy with the result?">Bagaimana jika saya tidak puas dengan hasilnya?</summary>
+            <p data-en="Request a revision in the workspace; each package includes revision rounds. The money stays in escrow until you approve, and our support team steps in if there is a dispute.">Minta revisi lewat workspace; setiap paket sudah termasuk jatah revisi. Dana tetap di escrow sampai Anda menyetujui, dan tim dukungan kami membantu jika terjadi sengketa.</p>
+          </details>
+          <details>
+            <summary data-en="When can I use VisualHub?">Kapan VisualHub bisa digunakan?</summary>
+            <p data-en="VisualHub is a concept in development. A soft launch is planned for May–June 2027 in Depok and South Jakarta, followed by the full launch in DKI Jakarta and Depok in July 2027.">VisualHub masih berupa konsep yang sedang dikembangkan. Soft launch direncanakan Mei–Juni 2027 di Depok dan Jakarta Selatan, lalu peluncuran penuh di DKI Jakarta dan Depok pada Juli 2027.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="assets/img/logo-mark-light.svg" alt="" width="34" height="28"><span class="brand-name">Visual<b>Hub</b></span></a>
+          <p class="footer-tag" data-en="Trusted visual creators, one tap away.">Kreator visual terpercaya, satu ketukan saja.</p>
+        </div>
+        <div>
+          <h4 data-en="Product">Produk</h4>
+          <ul>
+            <li><a href="#cara-kerja" data-en="How it works">Cara kerja</a></li>
+            <li><a href="#paket" data-en="Packages">Paket</a></li>
+            <li><a href="#kreator" data-en="For creators">Untuk kreator</a></li>
+            <li><a href="app.html" data-en="Prototype">Prototipe</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-en="Project">Proyek</h4>
+          <ul>
+            <li><a href="insights.html" data-en="Research and business plan">Riset &amp; rencana bisnis</a></li>
+            <li><a href="insights.html#tim" data-en="Team">Tim</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-en="About this site">Tentang situs ini</h4>
+          <p data-en="A course project for Product and Pricing Management, Faculty of Economics and Business, Universitas Indonesia. Group 3, lecturer Karto Adiwijaya.">Proyek mata kuliah Product and Pricing Management, Fakultas Ekonomi dan Bisnis Universitas Indonesia. Kelompok 3, dosen Karto Adiwijaya.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 VisualHub</span>
+        <span data-en="Concept prototype. Not yet in operation.">Prototipe konsep. Belum beroperasi.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/scenes.js"></script>
+  <script src="assets/js/landing.js"></script>
+</body>
+</html>
